@@ -1,7 +1,7 @@
 # Heart Disease Prediction
 
 ## Live Demo
-🚀 https://your-app-name.streamlit.app
+🚀https://heartdiseaseprediction-cjqby5g2artzqksiabugtn.streamlit.app/
 
 ## Features
 - Heart disease prediction using KNN
